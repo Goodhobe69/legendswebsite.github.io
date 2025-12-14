@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Legends Website</title>
+    <script src="https://unpkg.com/@ruffle-rs/ruffle"></script>
+    <style>
+        body {
+            margin: 0; 
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .center-heading {
+            text-align: center; 
+            color: navy;
+            border-bottom: 2px solid lightgray;
+            padding-bottom: 10px;
+        }
+        
+        /* --- CENTERING THE GAME CONTAINER --- */
+        #game-container {
+            /* 1. Set the container's width to match the game (800px) */
+            width: 800px; 
+            
+            /* 2. Apply auto margins to center the 800px block */
+            margin-left: auto;
+            margin-right: auto;
+            
+            /* Add vertical spacing */
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        
+        /* Make sure the embed element fills its container */
+        #game-container embed {
+            /* Ensure the embed element itself is displayed as a block */
+            display: block;
+            /* Ensure it fills the 800px container width */
+            width: 100%; 
+            /* Ensure it has the correct height */
+            height: 600px;
+        }
+    </style>
+</head>
+<body>
+    
+    <h1 class="center-heading">Legends Website</h1>
+    
+    <div id="game-container">
+        <embed 
+            src="papasburgeria.swf" 
+            width="800" 
+            height="600" 
+            style="border: 2px solid blue;">
+        </embed>
+    </div>
+    
+</body>
+</html>
